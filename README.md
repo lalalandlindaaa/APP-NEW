@@ -23,7 +23,7 @@ Facilitar o processo de adoção entre ONGs e adotantes, permitindo:
 ✔ Aprovar / Recusar adoções  
 ✔ Relatórios:
 - Animais cadastrados
-- Solicitações recebidas
+- Solicitações recebidaS
 - Solicitações aprovadas
 - Solicitações recusadas
 
